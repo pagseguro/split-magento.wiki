@@ -5,9 +5,7 @@ Aqui listamos módulos desenvolvidos por terceiros para a solução de Split.
 
 ## Webkul - O2TI
 
-<p align="center" style="background-color: #c5f015; color: #f1f1f1;">
-    :warning: O uso desse módulo requer a prévia aquisição do módulo Webkul Marketplace.
-</p>
+:warning: Para o uso desse módulo é necessária a prévia aquisição do módulo Webkul Marketplace.
 
 Baseado na solução da Webkul para Marketplace a extensão WebKulPagBank desenvolvida pela O2TI pode ser localizada [aqui](https://github.com/elisei/webkul-pagbank-dev).
 
