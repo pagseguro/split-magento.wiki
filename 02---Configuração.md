@@ -23,7 +23,7 @@ Acessar Menu de Configuração
 
 > Lojas → Vendas → Formas de Pagamento → Configurar
 
-![image](https://user-images.githubusercontent.com/1786389/227223385-da2d9a50-59ef-411c-be1a-6fe341c0c903.png)
+![image](https://github.com/pagseguro/split-magento/assets/1786389/abf524de-4b0f-4625-9f2c-f73a60d13d42)
 
 ### Dividir Pagamento
 Opções de configuração para o Split.
