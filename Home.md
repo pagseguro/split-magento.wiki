@@ -1,6 +1,6 @@
-# PagSeguro Split para Magento e Adobe
+# PagBank Split para Magento e Adobe
 
-Módulo para split de pagamento do PagSeguro em Magento e Adobe Commerce.
+Módulo para split de pagamento do PagBank em Magento e Adobe Commerce.
 
 ## Índice
 
