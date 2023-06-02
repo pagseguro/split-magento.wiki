@@ -40,16 +40,16 @@ Receivers -> é o nó de array com os vendedores da transação. Importante o so
 
 Você deve personalizar a classe PagBank\SplitMagento\Gateway\Request\Split\ReciversDataRequest, implementando em seu módulo um di.xml, como:
 
-´´´xml
+```xml
     <!-- Add Sub Seller to request -->
     <type name="PagBank\SplitMagento\Gateway\Request\Split\ReciversDataRequest">
         <plugin name="pagbank_webkul_add_sub_seller" type="[Vendor]\[Module_Name]\Plugin\Gateway\Request\Split\SubSellerReciversDataRequest" sortOrder="10" />
     </type>
-´´´
+```
 
 Sugerimos alterar apenas o recebedor secundário da transação, usando o método around para esse processo.
 
-´´´php
+```php
     /**
      * Build.
      *
@@ -94,7 +94,7 @@ Sugerimos alterar apenas o recebedor secundário da transação, usando o métod
         
         return $secondary;
     }
-´´´
+```
 
 Note que no exemplo os valores de Seller Data são recebidos de um Helper do módulo que você criou, você pode trocar essa abordagem pela que desejar.
 
