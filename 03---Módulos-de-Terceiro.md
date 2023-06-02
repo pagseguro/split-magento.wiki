@@ -14,5 +14,5 @@ Baseado na solução da Webkul para Marketplace a extensão WebKulPagBank desenv
 | Recurso | Suporte | Descrição |
 |-------|-------|-----------|
 | Account Id PagBank | :white_check_mark: | Cria uma seção para o Seller vincular sua conta PagBank. |
-| Split | :white_check_mark: | Com base no cálculo da solução Webkul os vendedores são comissionados a cada vendedor. |
-| Split para a Frenet | :white_check_mark: | Com base no cálculo da solução Webkul os vendedores são comissionados a cada vendedor. |
+| Split | :white_check_mark: | Com base no cálculo da solução Webkul os vendedores são comissionados a cada venda. |
+| Split para a Frenet | :white_check_mark: | Com base no cálculo da solução Webkul os vendedores são comissionados a cada venda. |
