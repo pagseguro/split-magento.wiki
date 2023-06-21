@@ -32,7 +32,7 @@ Opções de configuração para o Split.
 
 ![image](https://github.com/pagseguro/split-magento/assets/1786389/9088cacf-76c9-45ca-b91d-7cc4118054f6)
 
-## Visão dos Campos
+#### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
