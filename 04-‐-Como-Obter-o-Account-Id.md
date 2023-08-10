@@ -1,0 +1,1 @@
+https://minhaconta.pagseguro.uol.com.br/venda-online/integracoes/identificador-de-marketplace
