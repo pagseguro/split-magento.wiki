@@ -14,7 +14,7 @@ Você deve implementar em seu módulo, no seu arquivo `di.xml`, uma solicitaçã
 <virtualType name="PagBankRefundRequest" type="Magento\Payment\Gateway\Request\BuilderComposite">
     <arguments>
         <argument name="builders" xsi:type="array">
-            <item name="storeId" xsi:type="string">SUA_EMPRESA\SEU_MODULO\Gateway\Request\SellersToRefundRequest</item>
+            <item name="sellets_to_refund" xsi:type="string">SUA_EMPRESA\SEU_MODULO\Gateway\Request\SellersToRefundRequest</item>
         </argument>
     </arguments>
 </virtualType>
