@@ -7,7 +7,9 @@ Módulo para split de pagamento do PagBank em Magento e Adobe Commerce.
 1. [Instalação](../wiki/01---Instalação)
 2. [Configuração](../wiki/02---Configuração)
 3. [Módulos de Terceiro](../wiki/03---Módulos-de-Terceiro)
-4. [Como Personalizar a Regra de Split](../wiki/04---Como-Personalizar-a-Regra-de-Split)
+4. [Como Obter o Account Id](../wiki/04-‐-Como-Obter-o-Account-Id)
+5. [Como Personalizar a Regra de Split](../wiki/05---Como-Personalizar-a-Regra-de-Split)
+6. [Como personalizar a regras de Cancelamento Reembolso](../wiki/06-‐-Como-personalizar-a-regras-de-Cancelamento-Reembolso)
 
 ## Recursos
 
