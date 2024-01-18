@@ -6,7 +6,7 @@ Aqui, você encontrará instruções sobre como personalizar o nó de reembolso 
 
 Consulte a [documentação](https://dev.pagbank.uol.com.br/v2.2/reference/cancelar-um-pedido-com-divis%C3%A3o-do-pagamento_) para referência.
 
-## Personalizando o Recebedor
+## Personalizando o Reembolso
 
 Você deve implementar em seu módulo, no seu arquivo `di.xml`, uma solicitação para passar as informações dos sellers que participarão do processo de reembolso. Utilize o seguinte trecho de código em XML:
 
