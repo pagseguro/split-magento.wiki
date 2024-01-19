@@ -20,17 +20,4 @@ Você deve implementar em seu módulo, no seu arquivo `di.xml`, uma solicitaçã
 </virtualType>
 ```
 
-No arquivo SellersToRefundRequest.php você deve implementar a sua lógica de reembolso com os dados do sellers envolvidos.
-
-
-Além disso, você precisa alterar a URL de reembolso do módulo. Para fazer isso, crie um plugin para a classe PagBank\PaymentMagento\Gateway\Http\Client\RefundClient usando a função placeRequest. Utilize o arquivo di.xml para configurar o plugin.
-
-O trecho de código a seguir pode ser utilizado como referência:
-
-```xml
-<type name="PagBank\PaymentMagento\Gateway\Http\Client\RefundClient">
-    <plugin name="custom_refund_url" type="SUA_EMPRESA\SEU_MODULO\Plugin\RefundClientPlugin" sortOrder="1"/>
-</type>
-```
-
-Certifique-se de criar a classe SUA_EMPRESA\SEU_MODULO\Plugin\RefundClientPlugin com a lógica necessária para a personalização da URL de reembolso.
+No arquivo "`SellersToRefundRequest.php`" você deve implementar a sua lógica de reembolso com os dados do sellers envolvidos conforme a documentação de referência.
