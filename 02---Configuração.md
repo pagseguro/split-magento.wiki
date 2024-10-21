@@ -30,7 +30,7 @@ Opções de configuração para o Split.
 
 > Lojas → Vendas → Formas de Pagamento → Configurar
 
-![image](https://github.com/pagseguro/split-magento/assets/1786389/9088cacf-76c9-45ca-b91d-7cc4118054f6)
+![image](https://github.com/user-attachments/assets/70b77dfb-ec8f-4702-81f2-c53bab0fba87)
 
 #### Visão dos Campos
 
